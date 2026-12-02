@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Links</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 24px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 480px;
+      text-align: center;
+    }
+
+    .profile-img {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .profile-name {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .profile-bio {
+      font-size: 0.9rem;
+      color: #64748b;
+      margin-bottom: 24px;
+      line-height: 1.5;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .link-card {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      background-color: #ffffff;
+      color: #1e293b;
+      text-decoration: none;
+      padding: 14px 20px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+      transition: all 0.2s ease;
+    }
+
+    .link-card i {
+      position: absolute;
+      left: 20px;
+      font-size: 1.2rem;
+    }
+
+    .link-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      border-color: #cbd5e1;
+      background-color: #ffffff;
+    }
+
+    footer {
+      margin-top: 32px;
+      font-size: 0.75rem;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <img src="oosutaishi-hengao202605.jpg" class="profile-img">
+
+    <h1 class="profile-name">@bravotan</h1>
+    <p class="profile-bio">ITエンジニア・IT講師<br>日常の断片</p>
+
+    <div class="links">
+      <a href="https://bsky.app/profile/bravotan.bsky.social" target="_blank" rel="noopener noreferrer" class="link-card">
+        <i class="fa-brands fa-bluesky"></i> bluesky
+      </a>
+
+      <a href="https://suno.com/@bravotan" target="_blank" rel="noopener noreferrer" class="link-card">
+        <i class="fa-solid fa-music"></i> suno
+      </a>
+
+      <a href="https://x.com/bravotan" target="_blank" rel="noopener noreferrer" class="link-card">
+        <i class="fa-brands fa-x-twitter"></i> X (Twitter)
+      </a>
+
+      <a href="https://github.com/bravotan" target="_blank" rel="noopener noreferrer" class="link-card">
+        <i class="fa-brands fa-github"></i> GitHub
+      </a>
+
+      <a href="https://bravo.hatenablog.jp/" target="_blank" rel="noopener noreferrer" class="link-card">
+        <i class="fa-solid fa-globe"></i> Blog
+      </a>
+    </div>
+
+    <footer>
+      © 2026 bravotan
+    </footer>
+  </div>
+
+</body>
+</html>
